@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="hi-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Primary Metadata -->
+    <title>CropTracker - Best Mandi Rate Tracking & Agriculture Management App</title>
+    <meta name="description" content="CropTracker (Kisan Rate Tracker) is the #1 tool for Indian farmers to track Mandi rates, analyze crop price trends, manage farming records, and get expert agriculture management advice." />
+    <meta name="keywords" content="kisan tracker, crop tracking, crop tracker, crop tracker vercel app, crop record app, mandi rates, agriculture management, indian farming app" />
+    <meta name="author" content="CropTracker Team" />
+    <link rel="canonical" href="https://croptracker.vercel.app/" />
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="N-cHePjcL5uF7kxMwzFiso_ZOVaMLzEKXie_BmyBk6Y" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://croptracker.vercel.app/" />
+    <meta property="og:title" content="CropTracker - Professional Crop & Mandi Rate Tracking" />
+    <meta property="og:description" content="Digitize your farming records. Track daily Mandi rates and get smart analytics for better crop profitability." />
+    <meta property="og:image" content="https://croptracker.vercel.app/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://croptracker.vercel.app/" />
+    <meta property="twitter:title" content="CropTracker - Agriculture Record Management" />
+    <meta property="twitter:description" content="The best crop tracking app for Indian farmers. Stay updated with Mandi prices and weather alerts." />
+    
+    <meta name="theme-color" content="#16a34a" />
+    
+    <!-- Performance: Preconnect and Preload Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Hind:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Hind:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              hind: ['Hind', 'sans-serif'],
+            },
+            colors: {
+              kisan: {
+                50: '#f0fdf4',
+                100: '#dcfce7',
+                500: '#22c55e',
+                600: '#16a34a',
+                700: '#15803d',
+                800: '#166534',
+                900: '#14532d',
+              }
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.3s ease-out',
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            },
+            keyframes: {
+              fadeIn: {
+                '0%': { opacity: '0', transform: 'translateY(4px)' },
+                '100%': { opacity: '1', transform: 'translateY(0)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body { 
+        font-family: 'Poppins', sans-serif; 
+        background-color: #f8fafc;
+        margin: 0;
+        -webkit-font-smoothing: antialiased;
+      }
+      #root { min-height: 100vh; }
+      .skeleton {
+        background: linear-gradient(90deg, #f1f5f9 25%, #e2e8f0 50%, #f1f5f9 75%);
+        background-size: 200% 100%;
+        animation: loading 1.5s infinite;
+      }
+      @keyframes loading {
+        0% { background-position: 200% 0; }
+        100% { background-position: -200% 0; }
+      }
+      .pb-safe { padding-bottom: env(safe-area-inset-bottom, 20px); }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "@google/genai": "https://esm.sh/@google/genai@^1.37.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "firebase/app": "https://esm.sh/firebase@10.8.0/app",
+    "firebase/database": "https://esm.sh/firebase@10.8.0/database",
+    "firebase/": "https://esm.sh/firebase@^12.8.0/",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.2",
+    "vite": "https://esm.sh/vite@^7.3.1"
+  }
+}
+</script>
+</head>
+  <body class="bg-slate-50 text-slate-900 overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="./index.tsx" fetchpriority="high"></script>
+  </body>
+</html>

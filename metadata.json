@@ -1,0 +1,7 @@
+{
+  "name": "Kisan Rate Tracker",
+  "description": "A farmer-friendly app to track vegetable prices (Mandi rates), analyze trends, and get AI-powered farming advice.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
